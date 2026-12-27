@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #080a0f;
+    color: #e5e9f0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .font-display {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Strict matte obsidian athletic telemetry backdrop */
+.sea-bg {
+  background:
+    radial-gradient(circle at 50% 24%, rgba(29, 99, 220, 0.10) 0%, rgba(15, 23, 42, 0.08) 40%, transparent 68%),
+    linear-gradient(180deg, #07090e 0%, #0b0f17 55%, #07090e 100%);
+}
+
+/* Clean architectural panel surface (replaces flashy neon glass) */
+.glass-card {
+  background: rgba(15, 20, 30, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Minimal circular telemetry dial node */
+.orb-node {
+  background: #111622;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.orb-node:hover {
+  background: #161d2d;
+  border-color: rgba(59, 130, 246, 0.65);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.5),
+    0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
